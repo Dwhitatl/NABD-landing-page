@@ -217,3 +217,5 @@
     .hero-actions{flex-direction:column;}
     .footer-inner{flex-direction:column;}
   }
+  /* Fixed chat label above the chat button, lower right */
+  .nabd-chat-label{position:fixed;right:24px;bottom:92px;z-index:999999;background:#c9973a;color:#0e0e0e;font-family:'Barlow',sans-serif;font-size:13px;font-weight:700;padding:6px 12px;border-radius:8px;pointer-events:none;}
