@@ -1,13 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://nabd-justice.org/ford-intake/</loc>
-    <lastmod>2026-11-24T17:20:10.465Z</lastmod>
+    <loc>https://nabd-justice.org/</loc>
+    <lastmod>2026-12-12T01:09:40.326Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
-    <loc>https://nabd-justice.org/</loc>
-    <lastmod>2026-11-24T17:01:53.988Z</lastmod>
+    <loc>https://nabd-justice.org/privacy/</loc>
+    <lastmod>2026-12-12T00:07:29.925Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://nabd-justice.org/intake-privacy/</loc>
+    <lastmod>2026-12-12T00:07:23.724Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://nabd-justice.org/terms/</loc>
+    <lastmod>2026-12-12T00:07:09.076Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://nabd-justice.org/ford-intake/</loc>
+    <lastmod>2026-12-12T00:06:54.148Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
