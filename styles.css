@@ -152,15 +152,16 @@
 
   /* SPRING CONFERENCE */
   .conf-section{background:var(--bg2);}
-  .conf-grid{display:grid;grid-template-columns:1fr;gap:1.5rem;align-items:start;max-width:760px;}
+  .conf-grid{display:grid;grid-template-columns:1fr;gap:1rem;align-items:start;}
   .conf-copy h2{font-size:clamp(1.5rem,2.5vw,2rem);color:var(--ivory);margin-bottom:0.75rem;}
   .conf-copy p{font-size:0.92rem;color:var(--ivory-dim);line-height:1.75;margin-bottom:1rem;}
   .conf-speaker{font-size:0.85rem;color:var(--gold-light);font-weight:700;margin-bottom:1.25rem;}
-  .conf-list{display:flex;flex-direction:column;gap:0.75rem;}
-  .conf-item{display:flex;gap:0.9rem;align-items:flex-start;padding:0.9rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;}
+  .conf-list{display:grid;grid-template-columns:1fr 1fr;gap:0.6rem 1rem;}
+  .conf-item{display:flex;gap:0.6rem;align-items:flex-start;padding:0.6rem 0.8rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;}
   .conf-num{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold);min-width:1.5rem;}
   .conf-item-title{font-size:0.88rem;font-weight:700;color:var(--gold-light);margin-bottom:0.2rem;}
   .conf-item-desc{font-size:0.8rem;color:var(--muted);line-height:1.6;}
+  @media(max-width:600px){.conf-list{grid-template-columns:1fr;}}
 
   /* APPT SECTION */
   .appt-section{background:var(--bg3);}
