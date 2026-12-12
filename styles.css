@@ -50,6 +50,14 @@
   .nav-links a{font-size:0.8rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--ivory-dim);text-decoration:none;transition:color 0.2s;}
   .nav-links a:hover{color:var(--gold);}
   .nav-phone{font-size:0.82rem;font-weight:700;color:var(--gold);margin-right:1rem;white-space:nowrap;}
+  .nav-dd{position:relative;}
+  .nav-dd summary{list-style:none;cursor:pointer;font-size:0.8rem;font-weight:600;letter-spacing:0.05em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
+  .nav-dd summary::-webkit-details-marker{display:none;}
+  .nav-dd summary::after{content:' ▾';}
+  .nav-dd[open] summary{color:var(--gold-light);}
+  .nav-dd-menu{position:absolute;top:100%;right:0;margin-top:0.6rem;background:var(--bg2);border:1px solid var(--border2);border-radius:8px;padding:0.5rem;min-width:280px;z-index:10000;}
+  .nav-dd-menu a{display:block;padding:0.6rem 0.75rem;font-size:0.8rem;font-weight:600;letter-spacing:0.02em;text-transform:none;color:var(--ivory-dim);border-radius:6px;text-decoration:none;}
+  .nav-dd-menu a:hover{background:var(--gold-pale);color:var(--gold);}
 
   /* HERO */
   .hero{padding:3rem 0 2.5rem;}
@@ -142,6 +150,18 @@
   .chat-open-btn{display:block;text-align:center;background:var(--gold);color:#0e0e0e;font-weight:700;font-size:0.85rem;padding:0.75rem;border-radius:7px;text-decoration:none;transition:background 0.2s;}
   .chat-open-btn:hover{background:var(--gold-light);}
 
+  /* SPRING CONFERENCE */
+  .conf-section{background:var(--bg2);}
+  .conf-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
+  .conf-copy h2{font-size:clamp(1.5rem,2.5vw,2rem);color:var(--ivory);margin-bottom:0.75rem;}
+  .conf-copy p{font-size:0.92rem;color:var(--ivory-dim);line-height:1.75;margin-bottom:1rem;}
+  .conf-speaker{font-size:0.85rem;color:var(--gold-light);font-weight:700;margin-bottom:1.25rem;}
+  .conf-list{display:flex;flex-direction:column;gap:0.75rem;}
+  .conf-item{display:flex;gap:0.9rem;align-items:flex-start;padding:0.9rem 1rem;background:var(--surface);border:1px solid var(--border);border-radius:8px;}
+  .conf-num{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--gold);min-width:1.5rem;}
+  .conf-item-title{font-size:0.88rem;font-weight:700;color:var(--gold-light);margin-bottom:0.2rem;}
+  .conf-item-desc{font-size:0.8rem;color:var(--muted);line-height:1.6;}
+
   /* APPT SECTION */
   .appt-section{background:var(--bg3);}
   .appt-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start;}
@@ -205,11 +225,12 @@
   .footer-copy{font-size:0.72rem;color:var(--muted);line-height:1.8;text-align:center;border-top:1px solid var(--border);padding-top:1.5rem;}
 
   @media(max-width:900px){
-    .hero-grid,.mission-grid,.services-grid,.appt-grid,.support-grid,.contact-grid,.chat-feature-grid{grid-template-columns:1fr;}
+    .hero-grid,.mission-grid,.services-grid,.appt-grid,.support-grid,.contact-grid,.chat-feature-grid,.conf-grid{grid-template-columns:1fr;}
     .services-grid{grid-template-columns:1fr 1fr;}
     .hero-card{margin-top:1.5rem;}
     .mission-pillars{grid-template-columns:1fr;}
-    .nav-links{display:none;}
+    .nav-links{display:flex;gap:0.75rem;align-items:center;}
+    .nav-links > a{display:none;}
   }
   @media(max-width:600px){
     .services-grid{grid-template-columns:1fr;}
